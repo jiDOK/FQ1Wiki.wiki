@@ -5,7 +5,7 @@
 Ein Vektor beschreibt eine Verschiebung im Raum. Vektoren haben eine Richtung und eine Länge, auch Magnitude genannt.
 Am einfachsten kann man sich Vektoren als Pfeile vorstellen, die in eine bestimmte Richtung zeigen, und so werden sie auch meist grafisch dargestellt.
 
-![Vektoren01](https://raw.githubusercontent.com/jiDOK/FQ1Wiki/master/VectorsSVG/Vektoren01.svg?raw=true "Vektoren01")
+![./VectorsSVG/Vektoren01.svg](./VectorsSVG/Vektoren01.svg)
 
 Wir benutzen Vektoren in unseren zwei und dreidimensionalen Koordinatensystemen, um beispielsweise Richtungen, Geschwindigkeiten, oder Positionen anzugeben.
 Übrigens hat ein Vektor selbst eigentlich keine Position, er ist eine rein relative Größe. Man legt daher einen Nullpunkt (Origin) fest, auf den sich dann ein Ortsvektor (Position Vector) beziehen kann. Der Ortsvektor zeigt vom Nullpunkt aus auf die entsprechende Position.
