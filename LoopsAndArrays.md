@@ -46,15 +46,14 @@ public class Example : MonoBehaviour
 Die GameObjects sitzen einfach hintereinander in dem Array und haben einen bestimmten Index, beim Array immer von 0 aufsteigend:
 
 gameObjects
-
-1. ​	gameObjects[0]
-	. 	gameObjects[1]
-	. ​	gameObjects[2]
-	. 	gameObjects[3]
-	. 	gameObjects[4]
-	. 	gameObjects[5]
-	. ​	gameObjects[6]
-	. ​	gameObjects[7]
+1. gameObjects[0] 
+2. gameObjects[1]
+3. gameObjects[2]
+4. gameObjects[3]
+5. gameObjects[4]
+6. gameObjects[5]
+7. gameObjects[6]
+8. gameObjects[7]
 
 Wenn das i sich erhöht bekommen wir in unserer Schleife mit gameObjects[i] jeweils eine Referenz zum folgenden Objekt. Am Anfang, wenn i == 0 ist, bekommen wir gameObjects[0], beim nächsten Mal ist i == 1 und wir erhalten gameObjects[1] und so weiter. Wie man sieht, ist der letzte Index (7) genau eins kleiner als die Anzahl der vorhandenen Objekte. Deswegen steht in der Schleife oben i < gameObjects.Length als Bedingung, die 8 wäre schon zu hoch und wir wären out of range!
 
