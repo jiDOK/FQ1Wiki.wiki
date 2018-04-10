@@ -30,11 +30,11 @@ Bei der Addition von Vektoren kommt auch wieder ein Vektor heraus. Die Addition 
 
 Diese Addition von zwei Vektoren entspricht der Hintereinanderausführung der zugehörigen Verschiebungen
 
-![](C:\Users\jean-louise\Documents\MEGAsync\GPB_Doz_Material\FQ1MarkUp\VectorsSVG\Vektoren02.svg)
+<img src="https://cdn.rawgit.com/jiDOK/FQ1Wiki/master/VectorsSVG/Vektoren02.svg">
 
 Dieses Prinzip des Hintereinander gilt auch für die Aufteilung auf die jeweiligen Komponenten. Es ist möglich zunächst nur auf der X-Achse, dann nur auf der Y-Achse zu verschieben:
 
-![](C:\Users\jean-louise\Documents\MEGAsync\GPB_Doz_Material\FQ1MarkUp\VectorsSVG\Vektoren04.svg)
+<img src="https://cdn.rawgit.com/jiDOK/FQ1Wiki/master/VectorsSVG/Vektoren04.svg">
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=(0,&space;0)&space;&plus;&space;(5,&space;0)&space;&plus;&space;(3,&space;0)&space;&plus;&space;(0,&space;1)&space;&plus;&space;(0,&space;9)&space;=&space;(8,&space;10)" target="_blank"><img src="https://latex.codecogs.com/svg.latex?(0,&space;0)&space;&plus;&space;(5,&space;0)&space;&plus;&space;(3,&space;0)&space;&plus;&space;(0,&space;1)&space;&plus;&space;(0,&space;9)&space;=&space;(8,&space;10)" title="(0, 0) + (5, 0) + (3, 0) + (0, 1) + (0, 9) = (8, 10)" /></a>
 
@@ -46,7 +46,7 @@ Die Subtraktion läuft nach dem gleichen Schema ab.
 
 In der grafischen Darstellung muß der abgezogene Vektor natürlich in die Gegenrichtung weisen -  ein negativer Vektor zeigt immer in die exakt entgegengesetzte Richtung seiner positiven Version.
 
-![](C:\Users\jean-louise\Documents\MEGAsync\GPB_Doz_Material\FQ1MarkUp\VectorsSVG\Vektoren03.svg)
+<img src="https://cdn.rawgit.com/jiDOK/FQ1Wiki/master/VectorsSVG/Vektoren03.svg">
 
 Wenn man einen Vektor mit negativen Komponenten addiert, passiert das gleiche wie sonst beim Rechnen mit negativen Zahlen auch:
 
@@ -71,7 +71,7 @@ Auch die negativen Zahlen bieten keine Überraschungen:
 
 Der Vektor ist nun doppelt so lang allerdings in entgegengesetzter Richtung.
 
-![](C:\Users\jean-louise\Documents\MEGAsync\GPB_Doz_Material\FQ1MarkUp\VectorsSVG\Vektoren05.svg)
+<img src="https://cdn.rawgit.com/jiDOK/FQ1Wiki/master/VectorsSVG/Vektoren05.svg">
 
 Dieses Prinzip des Multiplizierens mit einem Skalar wird Skalierung (Englisch: Scaling) genannt.
 
