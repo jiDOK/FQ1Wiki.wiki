@@ -15,17 +15,17 @@ Ein Computer ist leider nicht so schlau. Alles muß man ihm haarklein erklären 
 
 Die gleiche Bestellung für einen Computer würde vom Konzept her eher folgendermaßen aussehen:
 
-Nehme Brief
-Fahre zur Post
-Gehe zum Briefkasten
-Werfe Brief in Briefschlitz
-Fahre zur Eisdiele
-Gehe zur Theke
-Bestelle 3 Kugeln im Becher, davon 2 Vanille, 1 Melone
-Wenn Melone nicht vorrätig: Bestelle 1 Vanille, 2 Schokolade
-Bezahle
-Fahre nach Hause
-Gebe Eis
+* Nehme Brief
+* Fahre zur Post
+* Gehe zum Briefkasten
+* Werfe Brief in Briefschlitz
+* Fahre zur Eisdiele
+* Gehe zur Theke
+* Bestelle 3 Kugeln im Becher, davon 2 Vanille, 1 Melone
+* Wenn Melone nicht vorrätig: Bestelle 1 Vanille, 2 Schokolade
+* Bezahle
+* Fahre nach Hause
+* Gebe Eis
 
 Einen solcher Block gesammelter Anweisungen, die Schritt für Schritt auszuführen sind nennt man auch Algorithmus.
 Jeder einzelne der oben aufgeführten Schritte ließe sich wieder in kleinere Teile zerlegen (Öffne Autotür, steige ein, stecke Schlüssel ins Zündschloß etc.)
