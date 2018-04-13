@@ -27,7 +27,7 @@ Die gleiche Bestellung für einen Computer würde vom Konzept her eher folgender
 * Fahre nach Hause
 * Gebe Eis
 
-Einen solcher Block gesammelter Anweisungen, die Schritt für Schritt auszuführen sind nennt man auch Algorithmus.
+Einen solchen Block gesammelter Anweisungen, die Schritt für Schritt auszuführen sind nennt man auch Algorithmus.
 Jeder einzelne der oben aufgeführten Schritte ließe sich wieder in kleinere Teile zerlegen (Öffne Autotür, steige ein, stecke Schlüssel ins Zündschloß etc.)
 
 Weitere Beispiele aus dem Alltag: Kochrezepte, Aufbauanleitung vom schwedischen Möbelhaus, Wecker stellen.
