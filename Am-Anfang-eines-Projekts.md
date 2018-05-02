@@ -8,4 +8,4 @@ Skybox ggf. ausstellen / umstellen<br>
 Edit>ProjectSettings>Other>Color Space auf Linear stellen<br>
 .NET auf 4.6 stellen, ggf Developer Pack für 4.6 herunterladen (wird in Visual Studio automatisch vorgeschlagen)<br>
 ProjectSettings>Editor: visible meta files, force text<br>
-
+Lighting Template erstellen
